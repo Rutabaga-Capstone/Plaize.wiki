@@ -1,4 +1,8 @@
 # Welcome to the Plant__-Rutabaga wiki!
+
+##neo4j Cypher common queries
+https://docs.google.com/document/d/1TiyX3iLOgjhYOFPgpNKseM-K2XpDhDV5ip9_tu5I_gs/edit?usp=sharing
+
 ## Google Drive shared folder
 https://drive.google.com/drive/folders/1p0H4PX28F5FDFLiaWhkwGiR_Ia7tRmtE
 
