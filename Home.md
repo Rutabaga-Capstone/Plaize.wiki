@@ -27,5 +27,5 @@ https://drive.google.com/open?id=14sc3veQ9fazu7et-qnv5998hPZST3H-o
 # Contact Info
 * Sean: gatewaywebdesign18@gmail.com
 * Fernando: fer@innovaresip.com
-* Randy: randydxp@gmail.com
+* Randy: randy@ArtsyArtys.com
 * Pawel: pawel3ala@gmail.com
